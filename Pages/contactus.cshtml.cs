@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace CRM.Pages
 {
-    public class loginModel : PageModel
+    public class contactusModel : PageModel
     {
         public void OnGet()
         {

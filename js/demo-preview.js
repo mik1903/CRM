@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{const b=e.target.closest('button[type="submit"],[role="group"] button,.google-btn');if(!b||b.closest('a'))return;e.preventDefault();document.querySelector('#demo-feedback').textContent='Preview only. No information was sent.';});document.addEventListener('submit',e=>e.preventDefault());

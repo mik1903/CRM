@@ -1,46 +1,75 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Static preview of the College CRM account screens."><title>College CRM | Account UI Demo</title><link rel="stylesheet" href="../style.css"><script defer src="../demo.js"></script></head><body><div class="login-container">
-<p class="preview-note">Static preview of the original Razor account screens. The .NET server, database and authentication are not connected.</p><h1>Create a sample account</h1>
-<p>Explore the original interface using preset demo values.</p>
-<div class="login-form demo-fields">
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../css/signin.css" rel="stylesheet"/>
+<title>Sign Up - MyApp</title>
+<style>
+</style>
+<link href="../css/demo-preview.css" rel="stylesheet"/></head>
+<body>
+<div class="content">
+<div class="login-container">
+<h1>CRM</h1>
+<p>Create an account to get started.</p>
+<div aria-label="Form preview" class="login-form" role="group">
 <!-- Full Name Input -->
-<span class="field-label">Sample name</span><div class="input-group">
+<div class="input-group">
 <span class="input-icon">
-<svg class="icon" fill="currentColor" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
-<path d="M224 256C288.6 256 336 208.6 336 144C336 79.44 288.6 32 224 32C159.4 32 112 79.44 112 144C112 208.6 159.4 256 224 256zM224 288C141.1 288 0 325.1 0 408V456C0 469.3 10.75 480 24 480H424C437.3 480 448 469.3 448 456V408C448 325.1 306.9 288 224 288z"></path>
+<svg class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" viewbox="-16 -16 480 544" xmlns="http://www.w3.org/2000/svg">
+<circle cx="224" cy="128" r="128"></circle>
+<path d="M178.3 304C79.8 304 0 383.8 0 482.3 0 498.7 13.3 512 29.7 512h388.6c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"></path>
 </svg>
 </span>
-<input aria-label="Sample name" autocomplete="off" readonly="readonly" type="text" value="Demo Student"/>
+<input autocomplete="off" placeholder="Full Name" readonly="" tabindex="-1" type="text"/>
 </div>
 <!-- Email Input -->
-<span class="field-label">Sample email</span><div class="input-group">
+<div class="input-group">
 <span class="input-icon">
-<svg class="icon" fill="currentColor" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-<path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"></path>
+<svg class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" viewbox="-16 -16 544 544" xmlns="http://www.w3.org/2000/svg">
+<path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64z"></path>
+<path d="M0 176V384c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V176"></path>
 </svg>
 </span>
-<input aria-label="Sample email" autocomplete="off" readonly="readonly" type="text" value="demo@example.invalid"/>
+<input autocomplete="off" placeholder="Email" readonly="" tabindex="-1" type="email"/>
 </div>
 <!-- Password Input with Toggle -->
-<span class="field-label">Masked placeholder</span><div class="input-group">
-<input aria-label="Masked placeholder" autocomplete="off" readonly="readonly" type="text" value="••••••••"/>
+<div class="input-group">
+<input autocomplete="off" placeholder="Password" readonly="" tabindex="-1" type="password"/>
 <span class="input-icon">
-<svg class="icon" fill="currentColor" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-<path d="M336 352c97.2 0 176-78.8 176-176S433.2 0 336 0S160 78.8 160 176c0 18.7 2.9 36.8 8.3 53.7L7 391c-4.5 4.5-7 10.6-7 17l0 80c0 13.3 10.7 24 24 24l80 0c13.3 0 24-10.7 24-24l0-40 40 0c13.3 0 24-10.7 24-24l0-40 40 0c6.4 0 12.5-2.5 17-7l33.3-33.3c16.9 5.4 35 8.3 53.7 8.3zM376 96a40 40 0 1 1 0 80 40 40 0 1 1 0-80z"></path>
+<svg class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" viewbox="-16 -16 544 544" xmlns="http://www.w3.org/2000/svg">
+<circle cx="336" cy="176" r="40"></circle>
+<path d="M336 352c97.2 0 176-78.8 176-176S433.2 0 336 0S160 78.8 160 176c0 18.7 2.9 36.8 8.3 53.7L7 391c-4.5 4.5-7 10.6-7 17v80c0 13.3 10.7 24 24 24h80c13.3 0 24-10.7 24-24v-40h40c13.3 0 24-10.7 24-24v-40h40c6.4 0 12.5-2.5 17-7l33.3-33.3c16.9 5.4 35 8.3 53.7 8.3z"></path>
 </svg>
 </span>
 </div>
 <!-- Confirm Password -->
-<span class="field-label">Confirm placeholder</span><div class="input-group">
-<input aria-label="Confirm placeholder" autocomplete="off" readonly="readonly" type="text" value="••••••••"/>
+<div class="input-group">
+<input autocomplete="off" placeholder="Confirm Password" readonly="" tabindex="-1" type="password"/>
 <span class="input-icon">
-<svg class="icon" fill="currentColor" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-<path d="M336 352c97.2 0 176-78.8 176-176S433.2 0 336 0S160 78.8 160 176c0 18.7 2.9 36.8 8.3 53.7L7 391c-4.5 4.5-7 10.6-7 17l0 80c0 13.3 10.7 24 24 24l80 0c13.3 0 24-10.7 24-24l0-40 40 0c13.3 0 24-10.7 24-24l0-40 40 0c6.4 0 12.5-2.5 17-7l33.3-33.3c16.9 5.4 35 8.3 53.7 8.3zM376 96a40 40 0 1 1 0 80 40 40 0 1 1 0-80z"></path>
+<svg class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" viewbox="-16 -16 544 544" xmlns="http://www.w3.org/2000/svg">
+<circle cx="336" cy="176" r="40"></circle>
+<path d="M336 352c97.2 0 176-78.8 176-176S433.2 0 336 0S160 78.8 160 176c0 18.7 2.9 36.8 8.3 53.7L7 391c-4.5 4.5-7 10.6-7 17v80c0 13.3 10.7 24 24 24h80c13.3 0 24-10.7 24-24v-40h40c13.3 0 24-10.7 24-24v-40h40c6.4 0 12.5-2.5 17-7l33.3-33.3c16.9 5.4 35 8.3 53.7 8.3z"></path>
 </svg>
 </span>
 </div>
 <!-- Submit Button -->
-<button class="submit-btn" data-mode="signup" type="button">Preview sign-up</button><p class="demo-status" role="status"></p>
-<p>Already have an account? <a class="login-link" href="../">Log In</a></p>
-
+<button class="submit-btn" type="submit">Sign Up</button>
+<p> <a class="signup-link" href="../signin/">Already have an account?</a></p>
+<!-- Display Success Message -->
 </div>
-</div></body></html>
+<!-- Separator -->
+<div class="separator">
+<span>or</span>
+</div>
+<!-- Google Login Button -->
+<button class="signin-button google-btn" type="button">
+<svg class="google-icon" height="50px" viewbox="0 0 50 50" width="50px" xmlns="http://www.w3.org/2000/svg"><path d="M 26 2 C 13.308594 2 3 12.308594 3 25 C 3 37.691406 13.308594 48 26 48 C 35.917969 48 41.972656 43.4375 45.125 37.78125 C 48.277344 32.125 48.675781 25.480469 47.71875 20.9375 L 47.53125 20.15625 L 46.75 20.15625 L 26 20.125 L 25 20.125 L 25 30.53125 L 36.4375 30.53125 C 34.710938 34.53125 31.195313 37.28125 26 37.28125 C 19.210938 37.28125 13.71875 31.789063 13.71875 25 C 13.71875 18.210938 19.210938 12.71875 26 12.71875 C 29.050781 12.71875 31.820313 13.847656 33.96875 15.6875 L 34.6875 16.28125 L 41.53125 9.4375 L 42.25 8.6875 L 41.5 8 C 37.414063 4.277344 31.960938 2 26 2 Z M 26 4 C 31.074219 4 35.652344 5.855469 39.28125 8.84375 L 34.46875 13.65625 C 32.089844 11.878906 29.199219 10.71875 26 10.71875 C 18.128906 10.71875 11.71875 17.128906 11.71875 25 C 11.71875 32.871094 18.128906 39.28125 26 39.28125 C 32.550781 39.28125 37.261719 35.265625 38.9375 29.8125 L 39.34375 28.53125 L 27 28.53125 L 27 22.125 L 45.84375 22.15625 C 46.507813 26.191406 46.066406 31.984375 43.375 36.8125 C 40.515625 41.9375 35.320313 46 26 46 C 14.386719 46 5 36.609375 5 25 C 5 13.390625 14.386719 4 26 4 Z"></path></svg>
+        Sign in with Google
+    </button>
+</div> <!-- This renders the content of the individual page -->
+</div>
+<aside aria-label="Portfolio demo" class="demo-preview"><strong>Portfolio demo</strong> · Prototype UI · sample content. Forms do not accept or send data.<span id="demo-feedback" role="status"></span></aside><script defer="" src="../js/demo-preview.js"></script></body>
+</html>

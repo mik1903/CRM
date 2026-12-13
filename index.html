@@ -1,27 +1,412 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Static preview of the College CRM account screens."><title>College CRM | Account UI Demo</title><link rel="stylesheet" href="./style.css"><script defer src="./demo.js"></script></head><body><div class="login-container">
-<p class="preview-note">Static preview of the original Razor account screens. The .NET server, database and authentication are not connected.</p><h1>Sign in to College CRM</h1>
-<p>Explore the original interface using preset demo values.</p>
-<div class="login-form demo-fields">
-<!-- Email Input -->
-<span class="field-label">Sample email</span><div class="input-group">
-<span class="input-icon">
-<svg class="icon" fill="currentColor" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-<path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"></path>
-</svg>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CRM - CRM</title>
+<link href="./lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="./css/site.css" rel="stylesheet"/>
+<link href="./css/layout.css" rel="stylesheet"/>
+<!------ Include the above in your HEAD tag ---------->
+<script src="./lib/jquery/dist/jquery.min.js"></script>
+<script defer="" src="./lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<link href="./css/demo-preview.css" rel="stylesheet"/></head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+<div class="container-fluid">
+<a class="navbar-brand" href="./">CRM</a>
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarSupportedContent" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">
+<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+<li class="nav-item">
+<a aria-current="page" class="nav-link active" href="./">Home</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="./services/">Services</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="./aboutus/">AboutUs</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="./contactus/">ContactUs</a>
+</li>
+</ul>
+<a href="./signin/"><button class="btn btn-success" type="submit">Sign in</button></a>
+<a href="./signup/"><button class="btn btn-outline-success" type="submit">Sign up for FREE</button></a>
+</div>
+</div>
+</nav>
+</header>
+<main role="main">
+<section class="main-container d-flex align-items-center bg-white p-5 rounded position-relative">
+<div class="container">
+<div class="row align-items-center">
+<!-- Left Section (Smaller Text Area) -->
+<div class="col-md-4 text-left">
+<h1 class="banner-text display-4 font-weight-bold text-primary">
+<span class="gradient-text">Build Stronger Connections,</span><br/>
+<span class="gradient-text2">Close More Deals!</span>
+</h1><p class="faith-demo-note">College project preview. This demonstrates the original UI, not a running CRM service.</p>
+<p class="text-muted lead font-italic">
+                    Boost productivity and streamline customer relationships with
+                    <span class="cursive font-weight-bold text-dark">our powerful CRM solution.</span>
+</p>
+<a class="btn btn-success px-4 py-2 mt-2" href="./signup/">Sign Up for Free</a>
+</div>
+<!-- Right Section (Larger Image, Positioned Correctly) -->
+<div class="col-md-8 text-center position-relative">
+<img alt="CRM Illustration" class="img-fluid main-image" src="./img/banner_img.png"/>
+</div>
+</div>
+</div>
+<!-- Non-Interfering Floating Vectors (Background Layer) -->
+<img alt="Vector Shape" class="floating-vector vector-1" src="./img/vector1 (1).png"/>
+<img alt="Vector Shape" class="floating-vector vector-3" src="./img/vector2.png"/>
+</section>
+<!-- CRM Features Section -->
+<section class="crm-features py-5">
+<div class="container text-center position-relative">
+<!-- Non-Interfering Floating Vectors (Background Layer) -->
+<img alt="Vector Shap" class="floating-vector vector-2" src="./img/vector3.png" style="width: 300px;"/>
+<!-- Section Heading -->
+<h2 class="section-title">🚀 Elevate Your Business with <span class="cursive highlight">Next-Gen CRM</span></h2>
+<p class="section-description">
+            Powerful tools to streamline sales, automate tasks, and build meaningful customer relationships.
+        </p>
+<!-- Features Grid -->
+<div class="row mt-5">
+<!-- Feature 1 -->
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<img alt="Lead Management Icon" class="logo-icon" src="./img/Lead Management.png"/>
+</div>
+<h4 class="feature-title">Lead Management</h4>
+<p class="feature-description">Track and nurture leads with ease, boosting your conversions.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<img alt="AI-Powered Automation Icon" class="logo-icon" src="./img/workflow automation.png"/>
+</div>
+<h4 class="feature-title">AI-Powered Automation</h4>
+<p class="feature-description">Automate repetitive tasks and focus on closing deals.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<img alt="Real-Time Analytics Icon" class="logo-icon" src="./img/real-time.png"/>
+</div>
+<h4 class="feature-title">Real-Time Analytics</h4>
+<p class="feature-description">Gain deep insights and track business performance in real-time.</p>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<img alt="Omnichannel Communication Icon" class="logo-icon" src="./img/network.png"/>
+</div>
+<h4 class="feature-title">Omnichannel Communication</h4>
+<p class="feature-description">Engage with customers through email, SMS, and social media.</p>
+</div>
+</div>
+<!-- Feature 5 -->
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<img alt="Mobile-Friendly Access Icon" class="logo-icon" src="./img/-mobile access.png"/>
+</div>
+<h4 class="feature-title">Mobile-Friendly Access</h4>
+<p class="feature-description">Manage your CRM from anywhere with seamless mobile support.</p>
+</div>
+</div>
+<!-- Feature 6 -->
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<img alt="Enterprise-Grade Security Icon" class="logo-icon" src="./img/Enterprise.png"/>
+</div>
+<h4 class="feature-title">Enterprise-Grade Security</h4>
+<p class="feature-description">Your data is encrypted and protected with top-tier security.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="testimonials-section">
+<div class="testimonial-heading">
+<h2>🌟 What Our Customers Say</h2><p class="demo-caption">Sample testimonials from the original prototype; not verified customer endorsements.</p>
+<p>Original prototype layout with example use cases.</p>
+</div>
+<div class="testimonial-container">
+<div class="testimonial-bubble" data-aos="fade-up" data-aos-duration="1000">
+<img alt="Placeholder avatar" class="testimonial-avatar" src="./img/profile-placeholder-1.svg"/>
+<p class="testimonial-text">Track leads and sales activity in one view.</p>
+<h4 class="customer-name">- Example A</h4>
+</div>
+<div class="testimonial-bubble" data-aos="fade-up" data-aos-duration="1200">
+<img alt="Placeholder avatar" class="testimonial-avatar" src="./img/profile-placeholder-2.svg"/>
+<p class="testimonial-text">Show the intended role of workflow automation.</p>
+<h4 class="customer-name">- Example B</h4>
+</div>
+<div class="testimonial-bubble" data-aos="fade-up" data-aos-duration="1400">
+<img alt="Placeholder avatar" class="testimonial-avatar" src="./img/profile-placeholder-3.svg"/>
+<p class="testimonial-text">Illustrate how analytics would fit into the CRM.</p>
+<h4 class="customer-name">- Example C</h4>
+</div>
+</div>
+</section>
+<section class="our-blog p-0 m-0 bg-silver">
+<div class="container work-process pb-5 pt-5">
+<div class="title mb-5 text-center">
+<!-- Section Heading -->
+<h2 class="section-title">📞 Stay Connected with Our <span class="cursive highlight">Follow-Up Process</span></h2>
+<p class="section-description">
+                A structured approach to ensure seamless communication, timely updates, and lasting relationships.
+            </p>
+</div>
+<!-- ============ Step 1 =========== -->
+<div class="row">
+<div class="col-md-5">
+<div class="process-box process-left" data-aos="fade-right" data-aos-duration="1000">
+<div class="row">
+<div class="col-md-5">
+<div class="process-step">
+<h2 class="cursive m-0 p-0">Step</h2>
+<h2 class="m-0 p-0">01</h2>
+</div>
+</div>
+<div class="col-md-7">
+<h5>Initial Contact</h5>
+<p><small>We reach out to understand your needs and gather essential details.</small></p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-2"></div>
+</div>
+<!-- ============ Step 2 =========== -->
+<div class="row">
+<div class="col-md-2"></div>
+<div class="col-md-5">
+<div class="process-box process-right" data-aos="fade-left" data-aos-duration="1000">
+<div class="row">
+<div class="col-md-5">
+<div class="process-step">
+<h2 class="cursive m-0 p-0">Step</h2>
+<h2 class="m-0 p-0">02</h2>
+</div>
+</div>
+<div class="col-md-7">
+<h5>Discussion</h5>
+<p><small>We discuss your goals, expectations, and any specific requirements.</small></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ============ Step 3 =========== -->
+<div class="row">
+<div class="col-md-5">
+<div class="process-box process-left" data-aos="fade-right" data-aos-duration="1000">
+<div class="row">
+<div class="col-md-5">
+<div class="process-step">
+<h2 class="cursive m-0 p-0">Step</h2>
+<h2 class="cursive m-0 p-0">03</h2>
+</div>
+</div>
+<div class="col-md-7">
+<h5>Proposal</h5>
+<p><small>We provide a tailored solution and outline the next steps.</small></p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-2"></div>
+</div>
+<!-- ============ Step 4 =========== -->
+<div class="row">
+<div class="col-md-2"></div>
+<div class="col-md-5">
+<div class="process-box process-right" data-aos="fade-left" data-aos-duration="1000">
+<div class="row">
+<div class="col-md-5">
+<div class="process-step">
+<h2 class="cursive m-0 p-0">Step</h2>
+<h2 class="cursive m-0 p-0">04</h2>
+</div>
+</div>
+<div class="col-md-7">
+<h5>Implementation</h5>
+<p><small>We execute the plan efficiently, ensuring quality and timeliness.</small></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ============ Step 5 =========== -->
+<div class="row">
+<div class="col-md-5">
+<div class="process-box process-left" data-aos="fade-right" data-aos-duration="1000">
+<div class="row">
+<div class="col-md-5">
+<div class="process-step">
+<h2 class="cursive m-0 p-0">Step</h2>
+<h2 class="cursive m-0 p-0">05</h2>
+</div>
+</div>
+<div class="col-md-7">
+<h5>Review &amp; Support</h5>
+<p><small>We ensure your satisfaction and provide ongoing support as needed.</small></p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-2"></div>
+</div>
+</div>
+</section>
+<script>
+    window.AOS?.init();
+</script>
+<!-- CRM Features Section -->
+<section class="crm-features bg-white">
+<div class="container text-center">
+<!-- Section Heading -->
+<h2 class="section-title">🔒 Unlock the Power of <span class="cursive highlight">Next-Gen CRM</span></h2>
+<p class="section-description">
+            Transform your business with AI-driven automation, seamless integrations, and real-time insights.
+        </p>
+</div>
+<div class="feature-bubbles">
+<!-- Feature 1 -->
+<div class="bubble" data-aos="zoom-in" data-aos-duration="1000">
+<div class="bubble-content">
+<!-- Add your SVG icon here -->
+<img alt="Enterprise-Grade Security Icon" class="logo-icon" src="./img/calendar_1118738.png"/>
+<h4>Smart Follow-Ups</h4>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="bubble" data-aos="zoom-in" data-aos-duration="1200">
+<div class="bubble-content">
+<!-- SVG Icon -->
+<img alt="Enterprise-Grade Security Icon" class="logo-icon" src="./img/efficiency_4482062.png"/>
+<h4>Real-Time Analytics</h4>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="bubble" data-aos="zoom-in" data-aos-duration="1400">
+<div class="bubble-content">
+<img alt="Enterprise-Grade Security Icon" class="logo-icon" src="./img/product_1933859.png"/>
+<h4>Workflow Automation</h4>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="bubble" data-aos="zoom-in" data-aos-duration="1600">
+<div class="bubble-content">
+<img alt="Enterprise-Grade Security Icon" class="logo-icon" src="./img/robot_3279177.png"/>
+<h4>Seamless Integrations</h4>
+</div>
+</div>
+<!-- Feature 5 -->
+<div class="bubble" data-aos="zoom-in" data-aos-duration="1800">
+<div class="bubble-content">
+<img alt="Enterprise-Grade Security Icon" class="logo-icon" src="./img/devops_12465335.png"/>
+<h4>AI Chatbot Support</h4>
+</div>
+</div>
+</div></section>
+</main>
+<footer class="footer-section">
+<div class="container">
+<div class="row">
+<!-- About Section -->
+<div class="col-md-4 footer-about">
+<h4 class="footer-title">About Us</h4>
+<p>We provide next-gen CRM solutions to help businesses grow, automate workflows, and improve customer relations.</p>
+</div>
+<!-- Quick Links -->
+<div class="col-md-2 footer-links">
+<h4 class="footer-title">Quick Links</h4>
+<ul>
+<li><a href="./">Home</a></li>
+<li><a href="./services/">Features</a></li>
+<li><span>Pricing</span></li>
+<li><a href="./contactus/">Contact</a></li>
+</ul>
+</div>
+<!-- Support -->
+<div class="col-md-2 footer-support">
+<h4 class="footer-title">Support</h4>
+<ul>
+<li><span>Help Center</span></li>
+<li><span>FAQs</span></li>
+<li><a href="./privacy/">Privacy Policy</a></li>
+<li><span>Terms of Service</span></li>
+</ul>
+</div>
+<!-- Social Media -->
+<div class="col-md-4 footer-social">
+<h4 class="footer-title">Follow Us</h4>
+<div class="social-icons">
+<span>
+<span>
+<img alt="Enterprise-Grade Security Icon" class="logo-icon2" src="./img/instagram_2111463.png"/>
 </span>
-<input aria-label="Sample email" autocomplete="off" readonly="readonly" type="text" value="demo@example.invalid"/>
-</div>
-<!-- Password Input -->
-<span class="field-label">Masked placeholder</span><div class="input-group">
-<span class="input-icon">
-<svg class="icon" fill="currentColor" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-<path d="M336 352c97.2 0 176-78.8 176-176S433.2 0 336 0S160 78.8 160 176c0 18.7 2.9 36.8 8.3 53.7L7 391c-4.5 4.5-7 10.6-7 17l0 80c0 13.3 10.7 24 24 24l80 0c13.3 0 24-10.7 24-24l0-40 40 0c13.3 0 24-10.7 24-24l0-40 40 0c6.4 0 12.5-2.5 17-7l33.3-33.3c16.9 5.4 35 8.3 53.7 8.3zM376 96a40 40 0 1 1 0 80 40 40 0 1 1 0-80z"></path>
-</svg>
 </span>
-<input aria-label="Masked placeholder" autocomplete="off" readonly="readonly" type="text" value="••••••••"/>
+<span>
+<span>
+<img alt="Enterprise-Grade Security Icon" class="logo-icon2" src="./img/social_12942327.png"/>
+</span>
+</span>
+<span>
+<span>
+<img alt="Enterprise-Grade Security Icon" class="logo-icon2" src="./img/twitter_3256013.png"/>
+</span>
+</span>
+<span>
+<span>
+<img alt="Enterprise-Grade Security Icon" class="logo-icon2" src="./img/github_3291695.png"/>
+</span>
+</span>
 </div>
-<!-- Submit Button -->
-<button class="submit-btn" data-mode="login" type="button">Preview sign-in</button><p class="demo-status" role="status"></p>
-<p>Don't have an account? <a class="signup-link" href="./signup/">Sign up</a></p>
 </div>
-</div></body></html>
+</div>
+<!-- Copyright -->
+<div class="footer-bottom text-center">
+<p>© 2025 Your Company. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script src="./js/site.js"></script>
+<script>
+        let lastScrollTop = 0;
+        const navbar = document.querySelector(".navbar");
+
+        window.addEventListener("scroll", function () {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+            if (scrollTop > lastScrollTop) {
+                // User is scrolling down, hide the navbar
+                navbar.style.top = "-80px";
+            } else {
+                // User is scrolling up, show the navbar smoothly
+                navbar.style.top = "0";
+            }
+            lastScrollTop = scrollTop;
+        });
+
+    </script>
+<aside aria-label="Portfolio demo" class="demo-preview"><strong>Portfolio demo</strong> · Prototype UI · sample content. Forms do not accept or send data.<span id="demo-feedback" role="status"></span></aside><script defer="" src="./js/demo-preview.js"></script></body>
+</html>

@@ -1,0 +1,1 @@
+document.querySelector('button.submit-btn').addEventListener('click',()=>{document.querySelector('.demo-status').textContent=document.querySelector('button.submit-btn').dataset.mode==='signup'?'Sample account screen complete. No account was created.':'Sample sign-in screen complete. No sign-in was performed.';});

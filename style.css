@@ -1,10 +1,4 @@
-﻿<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - MyApp</title>
-    <style>
+
         body {
             margin: 0;
             font-family: Arial, sans-serif;
@@ -121,12 +115,5 @@
                 background-color: #0056b3;
             }
 
-    </style>
-
-</head>
-<body>
-    <div class="content">
-        @RenderBody() <!-- This renders the content of the individual page -->
-    </div>
-</body>
-</html>
+    
+*{box-sizing:border-box}body{min-height:100svh;height:auto;padding:24px 14px;color:#fff}.login-container{width:min(100%,450px);position:relative;z-index:1}.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700}.field-label{display:block;margin:9px 0 4px;font-weight:700;font-size:.88rem}.preview-note,.footnote{color:#fff;line-height:1.45;font-size:.95rem}.preview-note{border-top:1px solid #ffffff72;padding-top:11px}.login-form label{display:block;text-align:left}.demo-fields .input-group input{color:#243652}.demo-fields .input-group img,.demo-fields .input-group svg{pointer-events:none}.submit-btn,.login-link,.signup-link{cursor:pointer}.demo-status{color:#fff;font-size:.9rem}.footnote{margin:14px 0 0}.login-container a:focus-visible,.login-container button:focus-visible{outline:3px solid #fff3a0;outline-offset:4px} @media(max-width:440px){.login-container{padding:22px 17px}} @media(prefers-reduced-motion:reduce){*{animation:none!important}}
